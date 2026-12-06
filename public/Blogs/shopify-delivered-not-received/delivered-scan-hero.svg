@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">A delivered scan that does not match a received parcel</title>
+  <desc id="desc">A carrier scan reads delivered at a doorstep while the customer's message says nothing arrived, with a question mark between the two records.</desc>
+  <rect width="1600" height="900" fill="#f6f5f1"/>
+  <rect x="80" y="70" width="1440" height="760" rx="40" fill="#f6f5f1" stroke="#131313" stroke-width="4"/>
+  <text x="140" y="155" fill="#131313" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700">DELIVERED, BUT NOT RECEIVED</text>
+  <text x="140" y="205" fill="#707178" font-family="Inter, Arial, sans-serif" font-size="26">Two records disagree. Evidence decides which one wins.</text>
+
+  <rect x="140" y="300" width="500" height="340" rx="28" fill="#131313"/>
+  <text x="185" y="370" fill="#facc15" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700">CARRIER SCAN</text>
+  <text x="185" y="440" fill="#f6f5f1" font-family="Inter, Arial, sans-serif" font-size="40" font-weight="700">Delivered</text>
+  <text x="185" y="500" fill="#f6f5f1" font-family="Inter, Arial, sans-serif" font-size="24">Timestamp and location</text>
+  <text x="185" y="545" fill="#f6f5f1" font-family="Inter, Arial, sans-serif" font-size="24">Photo or signature, if any</text>
+
+  <circle cx="800" cy="470" r="90" fill="#facc15" stroke="#131313" stroke-width="4"/>
+  <text x="800" y="505" text-anchor="middle" fill="#131313" font-family="Inter, Arial, sans-serif" font-size="100" font-weight="700">?</text>
+
+  <rect x="960" y="300" width="500" height="340" rx="28" fill="#f6f5f1" stroke="#131313" stroke-width="4"/>
+  <text x="1005" y="370" fill="#131313" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700">CUSTOMER MESSAGE</text>
+  <text x="1005" y="440" fill="#131313" font-family="Inter, Arial, sans-serif" font-size="40" font-weight="700">Nothing arrived</text>
+  <text x="1005" y="500" fill="#707178" font-family="Inter, Arial, sans-serif" font-size="24">Address, safe place, household</text>
+  <text x="1005" y="545" fill="#707178" font-family="Inter, Arial, sans-serif" font-size="24">Past claims on this account</text>
+
+  <text x="140" y="740" fill="#131313" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700">Check evidence first. Then choose refund, reship or claim.</text>
+</svg>

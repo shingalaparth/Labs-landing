@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Decision flow for a package marked delivered but not received</title>
+  <desc id="desc">A flow from customer report to evidence check, then to either a reship, a refund or a closer review, with a carrier or insurance claim running in parallel.</desc>
+  <rect width="1600" height="900" fill="#f6f5f1"/>
+  <rect x="80" y="70" width="1440" height="760" rx="40" fill="#f6f5f1" stroke="#131313" stroke-width="4"/>
+  <text x="140" y="150" fill="#131313" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700">DELIVERED CLAIM DECISION FLOW</text>
+
+  <rect x="140" y="260" width="300" height="130" rx="24" fill="#131313"/>
+  <text x="290" y="315" text-anchor="middle" fill="#f6f5f1" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700">Customer report</text>
+  <text x="290" y="355" text-anchor="middle" fill="#f6f5f1" font-family="Inter, Arial, sans-serif" font-size="22">Order and scan</text>
+
+  <path d="M440 325 H540" stroke="#131313" stroke-width="5"/>
+  <polygon points="540,310 570,325 540,340" fill="#131313"/>
+
+  <rect x="570" y="260" width="330" height="130" rx="24" fill="#facc15" stroke="#131313" stroke-width="4"/>
+  <text x="735" y="315" text-anchor="middle" fill="#131313" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700">Five evidence checks</text>
+  <text x="735" y="355" text-anchor="middle" fill="#131313" font-family="Inter, Arial, sans-serif" font-size="22">Address, proof, history</text>
+
+  <path d="M900 325 H1000" stroke="#131313" stroke-width="5"/>
+  <polygon points="1000,310 1030,325 1000,340" fill="#131313"/>
+
+  <rect x="1030" y="170" width="400" height="110" rx="24" fill="#f6f5f1" stroke="#131313" stroke-width="4"/>
+  <text x="1230" y="222" text-anchor="middle" fill="#131313" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700">Looks genuine: reship</text>
+  <text x="1230" y="257" text-anchor="middle" fill="#707178" font-family="Inter, Arial, sans-serif" font-size="22">Lowest cost</text>
+
+  <rect x="1030" y="310" width="400" height="110" rx="24" fill="#f6f5f1" stroke="#131313" stroke-width="4"/>
+  <text x="1230" y="362" text-anchor="middle" fill="#131313" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700">Customer prefers money</text>
+  <text x="1230" y="397" text-anchor="middle" fill="#707178" font-family="Inter, Arial, sans-serif" font-size="22">Refund the order</text>
+
+  <rect x="1030" y="450" width="400" height="110" rx="24" fill="#131313"/>
+  <text x="1230" y="502" text-anchor="middle" fill="#f6f5f1" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700">Repeat or odd pattern</text>
+  <text x="1230" y="537" text-anchor="middle" fill="#f6f5f1" font-family="Inter, Arial, sans-serif" font-size="22">Verify before paying</text>
+
+  <rect x="570" y="620" width="860" height="110" rx="24" fill="#f6f5f1" stroke="#131313" stroke-width="4" stroke-dasharray="14 10"/>
+  <text x="1000" y="672" text-anchor="middle" fill="#131313" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700">In parallel: carrier trace or insurance claim</text>
+  <text x="1000" y="707" text-anchor="middle" fill="#707178" font-family="Inter, Arial, sans-serif" font-size="22">Routed by carrier from the order page</text>
+  <path d="M735 390 V620" stroke="#131313" stroke-width="4" stroke-dasharray="14 10"/>
+</svg>

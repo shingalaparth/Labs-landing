@@ -4,7 +4,7 @@ draft: false
 title: "Shopify Order Tracking Not Updating? Find the Break"
 description: "Shopify order tracking not updating? Compare the carrier, Shopify admin, and customer view to find the broken handoff and choose the right owner."
 publishedOn: "2026-11-16"
-updatedOn: "2026-11-16"
+updatedOn: "2026-12-06"
 category: "COD & order operations"
 author: "Mehul"
 coverImage: "/Blogs/shopify-order-tracking-not-updating/order-tracking-handoff-hero.svg"
@@ -73,7 +73,7 @@ Repeating the same tracking link does not resolve uncertainty. Send a short upda
 
 > “We checked order [order number]. The carrier's latest verified event is [event] at [location or facility] on [date]. [Warehouse, carrier, or store team] owns the next step, and we will check again on [date]. If the status changes sooner, your order page will update automatically.”
 
-Do not call a parcel lost because Shopify is stale, and do not promise a delivery date that the carrier has not supplied. If the carrier declares an exception, follow its local process and the store's refund or replacement policy.
+Do not call a parcel lost because Shopify is stale, and do not promise a delivery date that the carrier has not supplied. When the carrier does show delivery but the customer disagrees, use the [delivered-but-not-received decision guide](/blog/shopify-delivered-not-received). If the carrier declares an exception, follow its local process and the store's refund or replacement policy.
 
 ## Turn stale tracking into an exception queue
 
