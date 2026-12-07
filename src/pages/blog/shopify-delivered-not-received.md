@@ -4,7 +4,7 @@ draft: false
 title: "Package Marked Delivered But Not Received: Next Steps"
 description: "Package marked delivered but not received? Run five evidence checks, compare refund and reship costs, and route the claim correctly for your Shopify store."
 publishedOn: "2026-12-06"
-updatedOn: "2026-12-06"
+updatedOn: "2026-12-07"
 category: "COD & order operations"
 author: "Mehul"
 coverImage: "/Blogs/shopify-delivered-not-received/delivered-scan-hero.svg"
@@ -33,7 +33,7 @@ Shopify's help content is clear about one thing. Its [*Submitting shipping claim
 Work through these in order. Each takes a few minutes, and together they separate honest mistakes from patterns that need review.
 
 1. **Compare the delivery scan with the order.** Note the timestamp, the location detail and any photo or signature the carrier shows. A scan far from the address, or at an odd hour, is a carrier problem.
-2. **Re-read the address.** A missing flat number, a transposed postcode or an unusual instruction ("leave with neighbour") explains many cases.
+2. **Re-read the address.** A missing flat number, a transposed postcode or an unusual instruction ("leave with neighbour") explains many cases. If the order address itself is at fault, follow the [steps for a wrong shipping address](/blog/customer-entered-wrong-shipping-address).
 3. **Ask the household questions.** Another family member, a building manager, a parcel locker or a safe place can hold the parcel.
 4. **Open a carrier trace as the sender.** Carriers generally deal with the shipper, so the enquiry needs to come from you, not the customer. Ask for proof of delivery and scan location.
 5. **Check the account history.** Look for earlier "not received" reports on the same customer, address or phone number. The [high-risk order guide](/blog/shopify-high-risk-order) covers the signals worth reading together.

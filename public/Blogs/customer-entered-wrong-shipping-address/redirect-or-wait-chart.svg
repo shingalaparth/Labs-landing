@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrative cost of waiting for a return compared with redirecting</title>
+  <desc id="desc">Illustrative example. Waiting costs 19.2 when the return chance is 90 percent, 24 at 50 percent and 28.8 at 10 percent. A successful redirect costs 20 in each case.</desc>
+  <rect width="1600" height="900" fill="#f6f5f1"/>
+  <text x="100" y="120" fill="#131313" font-family="Inter, Arial, sans-serif" font-size="48" font-weight="800">Wait for the return, or pay to redirect?</text>
+  <text x="100" y="170" fill="#707178" font-family="Inter, Arial, sans-serif" font-size="28">Illustrative example: extra cost per parcel, any currency</text>
+
+  <path d="M140 720 H1500" stroke="#131313" stroke-width="4"/>
+  <!-- bars: 15 px per unit -->
+  <rect x="260" y="432" width="220" height="288" fill="#facc15" stroke="#131313" stroke-width="4"/>
+  <rect x="690" y="360" width="220" height="360" fill="#facc15" stroke="#131313" stroke-width="4"/>
+  <rect x="1120" y="288" width="220" height="432" fill="#facc15" stroke="#131313" stroke-width="4"/>
+  <path d="M140 420 H1500" stroke="#131313" stroke-width="5" stroke-dasharray="18 12"/>
+
+  <g fill="#131313" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">
+    <text x="370" y="470">19.2</text>
+    <text x="800" y="344">24.0</text>
+    <text x="1230" y="272">28.8</text>
+  </g>
+  <g fill="#131313" font-family="Inter, Arial, sans-serif" font-size="28" text-anchor="middle">
+    <text x="370" y="766">90% chance it returns</text>
+    <text x="800" y="766">50% chance it returns</text>
+    <text x="1230" y="766">10% chance it returns</text>
+  </g>
+  <text x="140" y="400" fill="#131313" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700">Redirect: 20</text>
+  <rect x="140" y="820" width="28" height="28" fill="#facc15" stroke="#131313" stroke-width="3"/>
+  <text x="182" y="843" fill="#131313" font-family="Inter, Arial, sans-serif" font-size="24">Expected cost of waiting</text>
+  <path d="M560 834 H640" stroke="#131313" stroke-width="5" stroke-dasharray="18 12"/>
+  <text x="660" y="843" fill="#131313" font-family="Inter, Arial, sans-serif" font-size="24">Cost if the redirect succeeds</text>
+</svg>

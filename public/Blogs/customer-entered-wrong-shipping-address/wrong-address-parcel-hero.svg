@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">A parcel with a wrong shipping address and its correction</title>
+  <desc id="desc">A parcel carries a crossed out address label. Beside it, a corrected address card asks where the parcel is now: not labelled, labelled, or with the carrier.</desc>
+  <rect width="1600" height="900" fill="#f6f5f1"/>
+  <text x="100" y="140" fill="#131313" font-family="Inter, Arial, sans-serif" font-size="64" font-weight="800">Wrong shipping address</text>
+  <text x="100" y="196" fill="#707178" font-family="Inter, Arial, sans-serif" font-size="32">Where the parcel is decides what you can still do</text>
+
+  <rect x="100" y="270" width="660" height="420" rx="28" fill="#facc15" stroke="#131313" stroke-width="6"/>
+  <rect x="390" y="270" width="80" height="420" fill="#131313" opacity="0.12"/>
+  <rect x="170" y="360" width="520" height="240" rx="16" fill="#f6f5f1" stroke="#131313" stroke-width="4"/>
+  <text x="205" y="425" fill="#707178" font-family="Inter, Arial, sans-serif" font-size="26">SHIP TO</text>
+  <text x="205" y="485" fill="#131313" font-family="Inter, Arial, sans-serif" font-size="36" font-weight="700">12 Old Street</text>
+  <text x="205" y="540" fill="#131313" font-family="Inter, Arial, sans-serif" font-size="30">Flat number missing</text>
+  <path d="M195 458 L660 558 M660 458 L195 558" stroke="#131313" stroke-width="8" stroke-linecap="round"/>
+
+  <rect x="880" y="270" width="620" height="170" rx="28" fill="#131313"/>
+  <text x="925" y="335" fill="#facc15" font-family="Inter, Arial, sans-serif" font-size="26">CORRECTED</text>
+  <text x="925" y="395" fill="#f6f5f1" font-family="Inter, Arial, sans-serif" font-size="36" font-weight="700">Flat 4, 21 Old Street</text>
+
+  <g fill="#f6f5f1" stroke="#131313" stroke-width="4">
+    <rect x="880" y="480" width="620" height="60" rx="14"/>
+    <rect x="880" y="555" width="620" height="60" rx="14"/>
+    <rect x="880" y="630" width="620" height="60" rx="14"/>
+  </g>
+  <g fill="#131313" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="600">
+    <text x="915" y="520">No label: edit the order</text>
+    <text x="915" y="595">Label, no scan: void and rebuy</text>
+    <text x="915" y="670">With carrier: redirect or wait</text>
+  </g>
+  <text x="100" y="800" fill="#707178" font-family="Inter, Arial, sans-serif" font-size="26">Confirm the request comes from the buyer before changing anything.</text>
+</svg>
