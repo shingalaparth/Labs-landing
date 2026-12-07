@@ -49,9 +49,9 @@ test('blog is linked in navigation and discovers Markdown posts newest first', (
 
 test('every primary service has a fixed paid pilot and a custom offer', () => {
   assert.equal(serviceOffers.length, 3);
-  assert.equal(pilotPrice.amount, 5000);
+  assert.equal(pilotPrice.amount, 1000);
   assert.equal(pilotPrice.currency, 'USD');
-  assert.equal(formatPilotPrice(), '$5,000');
+  assert.equal(formatPilotPrice(), '$1,000');
   for (const offer of serviceOffers) {
     assert.ok(offer.pilot.name.trim() && offer.pilot.promise.trim());
     assert.ok(offer.custom.name.trim() && offer.custom.promise.trim());

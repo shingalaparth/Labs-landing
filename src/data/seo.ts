@@ -47,7 +47,7 @@ export const pageSeo: Record<string, PageSeo> = {
   },
   "/offers": {
     "title": "AI & Shopify Services: Pricing and Scope",
-    "description": "Compare MlabsGrowth Shopify, order operations and AI workflow services. Explore the $5,000 USD pilot, deliverables, custom scope and free audit call.",
+    "description": "Compare MlabsGrowth Shopify, order operations and AI workflow services. Explore the $1,000 USD pilot, deliverables, custom scope and free audit call.",
     "label": "Pricing & scope",
     "type": "CollectionPage"
   },

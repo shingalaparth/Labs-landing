@@ -1,7 +1,7 @@
 import type { ServiceRoute } from '@/data/services';
 
 export const pilotPrice = {
-  amount: 5000,
+  amount: 1000,
   currency: 'USD',
 } as const;
 
