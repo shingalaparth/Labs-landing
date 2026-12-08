@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Inventory writer audit flow</title>
+  <desc id="desc">A flow from selecting one SKU and location through state comparison, adjustment history, writer logs, and a durable fix.</desc>
+  <rect width="1600" height="900" fill="#f6f5f1"/>
+  <text x="100" y="105" fill="#131313" font-family="Inter, Arial, sans-serif" font-size="38" font-weight="800">FOLLOW THE INVENTORY WRITE</text>
+  <text x="100" y="150" fill="#707178" font-family="Inter, Arial, sans-serif" font-size="24">A mismatch becomes actionable when the record, event and owner line up.</text>
+
+  <rect x="100" y="235" width="260" height="170" rx="24" fill="#131313"/>
+  <text x="132" y="285" fill="#facc15" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700">ISOLATE</text>
+  <text x="132" y="330" fill="#f6f5f1" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700">SKU + location</text>
+  <text x="132" y="368" fill="#f6f5f1" font-family="Inter, Arial, sans-serif" font-size="22">One affected record</text>
+
+  <path d="M375 320 H455" stroke="#facc15" stroke-width="10" stroke-linecap="round"/>
+  <polygon points="455,320 423,300 423,340" fill="#facc15"/>
+
+  <rect x="470" y="235" width="260" height="170" rx="24" fill="#f6f5f1" stroke="#131313" stroke-width="4"/>
+  <text x="502" y="285" fill="#707178" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700">COMPARE</text>
+  <text x="502" y="330" fill="#131313" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700">Same stock state</text>
+  <text x="502" y="368" fill="#707178" font-family="Inter, Arial, sans-serif" font-size="22">At the same time</text>
+
+  <path d="M745 320 H825" stroke="#facc15" stroke-width="10" stroke-linecap="round"/>
+  <polygon points="825,320 793,300 793,340" fill="#facc15"/>
+
+  <rect x="840" y="235" width="260" height="170" rx="24" fill="#f6f5f1" stroke="#131313" stroke-width="4"/>
+  <text x="872" y="285" fill="#707178" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700">TRACE</text>
+  <text x="872" y="330" fill="#131313" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700">Adjustment history</text>
+  <text x="872" y="368" fill="#707178" font-family="Inter, Arial, sans-serif" font-size="22">Find the first bad event</text>
+
+  <path d="M1115 320 H1195" stroke="#facc15" stroke-width="10" stroke-linecap="round"/>
+  <polygon points="1195,320 1163,300 1163,340" fill="#facc15"/>
+
+  <rect x="1210" y="235" width="290" height="170" rx="24" fill="#facc15" stroke="#131313" stroke-width="4"/>
+  <text x="1242" y="285" fill="#131313" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700">VERIFY</text>
+  <text x="1242" y="330" fill="#131313" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700">Writer delivery log</text>
+  <text x="1242" y="368" fill="#131313" font-family="Inter, Arial, sans-serif" font-size="22">Request, response, retry</text>
+
+  <path d="M1355 430 V505 H800 V555" fill="none" stroke="#131313" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="800,555 780,523 820,523" fill="#131313"/>
+
+  <rect x="245" y="575" width="1110" height="215" rx="32" fill="#131313"/>
+  <text x="300" y="632" fill="#facc15" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700">FIX THE FAILURE MODE</text>
+  <line x1="300" y1="662" x2="1300" y2="662" stroke="#707178" stroke-width="3"/>
+  <text x="300" y="716" fill="#f6f5f1" font-family="Inter, Arial, sans-serif" font-size="24">STATE</text>
+  <text x="500" y="716" fill="#f6f5f1" font-family="Inter, Arial, sans-serif" font-size="24">LOCATION</text>
+  <text x="750" y="716" fill="#f6f5f1" font-family="Inter, Arial, sans-serif" font-size="24">DELIVERY</text>
+  <text x="970" y="716" fill="#f6f5f1" font-family="Inter, Arial, sans-serif" font-size="24">STALE WRITE</text>
+  <text x="1215" y="716" fill="#f6f5f1" font-family="Inter, Arial, sans-serif" font-size="24">OWNER</text>
+  <text x="300" y="758" fill="#707178" font-family="Inter, Arial, sans-serif" font-size="22">Align names</text>
+  <text x="500" y="758" fill="#707178" font-family="Inter, Arial, sans-serif" font-size="22">Repair mapping</text>
+  <text x="750" y="758" fill="#707178" font-family="Inter, Arial, sans-serif" font-size="22">Retry safely</text>
+  <text x="970" y="758" fill="#707178" font-family="Inter, Arial, sans-serif" font-size="22">Reject old data</text>
+  <text x="1215" y="758" fill="#707178" font-family="Inter, Arial, sans-serif" font-size="22">Choose one</text>
+</svg>

@@ -4,7 +4,7 @@ draft: false
 title: "Shopify Stock Count: A Variance-First Workflow"
 description: "Run a Shopify stock count without overwriting good data. Use this variance-first workflow to count, review, approve and trace inventory changes."
 publishedOn: "2026-10-21"
-updatedOn: "2026-11-04"
+updatedOn: "2026-11-20"
 category: "Inventory & planning"
 author: "Mehul"
 coverImage: "/Blogs/shopify-stock-count/shopify-stock-count-hero.svg"
@@ -91,6 +91,8 @@ Before approving a mismatch, ask which event could explain it. Common paths incl
 Shopify's [inventory adjustment history documentation](https://help.shopify.com/en/manual/inventory-and-locations/adjusting-inventory/adjustment-history) says the product or variant view shows who or what made a change, when it happened, and how on-hand, available, committed, unavailable, and incoming inventory moved. The product-level history covers the latest 180 days; older analysis can use the Inventory adjustment changes report.
 
 This is where the count becomes useful. If the same SKU is repeatedly short after receiving, fix receiving. If positive and negative differences mirror across locations, inspect transfers. If an app appears in the change history, verify its rules before blaming the counter.
+
+If the count is correct but the number changes again, use the [Shopify inventory sync teardown](/blog/shopify-inventory-not-syncing) to identify the last writer before making another correction.
 
 The [Shopify purchase order reports guide](/blog/shopify-purchase-order-reports) helps trace ordered, transferred, accepted, rejected, and outstanding stock. Clean receiving records first; otherwise, the count corrects the symptom while the source error stays active.
 
