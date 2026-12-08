@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Sales report total and bank deposit joined by four gap buckets</title>
+  <desc id="desc">A large sales report card on the left and a smaller bank deposit card on the right. Between them are four buckets named Elsewhere, Later, Held and Gone.</desc>
+  <rect width="1600" height="900" fill="#f6f5f1"/>
+  <text x="100" y="130" fill="#131313" font-family="Inter, Arial, sans-serif" font-size="60" font-weight="800">Why the deposit is smaller</text>
+  <text x="100" y="188" fill="#707178" font-family="Inter, Arial, sans-serif" font-size="30">Give every part of the gap a name</text>
+
+  <rect x="100" y="270" width="360" height="520" rx="20" fill="#ffffff" stroke="#131313" stroke-width="5"/>
+  <rect x="140" y="330" width="280" height="34" rx="8" fill="#131313"/>
+  <rect x="140" y="400" width="230" height="22" rx="8" fill="#707178"/>
+  <rect x="140" y="450" width="260" height="22" rx="8" fill="#707178"/>
+  <rect x="140" y="500" width="200" height="22" rx="8" fill="#707178"/>
+  <text x="280" y="740" fill="#131313" font-family="Inter, Arial, sans-serif" font-size="38" font-weight="800" text-anchor="middle">Sales report</text>
+
+  <g fill="#facc15" stroke="#131313" stroke-width="4">
+    <rect x="600" y="270" width="400" height="106" rx="16"/>
+    <rect x="600" y="408" width="400" height="106" rx="16"/>
+    <rect x="600" y="546" width="400" height="106" rx="16"/>
+    <rect x="600" y="684" width="400" height="106" rx="16"/>
+  </g>
+  <g fill="#131313" font-family="Inter, Arial, sans-serif" font-size="38" font-weight="800" text-anchor="middle">
+    <text x="800" y="336">Elsewhere</text>
+    <text x="800" y="474">Later</text>
+    <text x="800" y="612">Held</text>
+    <text x="800" y="750">Gone</text>
+  </g>
+
+  <g stroke="#131313" stroke-width="6" fill="none">
+    <path d="M480 530 H575"/>
+    <path d="M550 505 L578 530 L550 555"/>
+    <path d="M1020 530 H1115"/>
+    <path d="M1090 505 L1118 530 L1090 555"/>
+  </g>
+
+  <rect x="1140" y="390" width="360" height="280" rx="20" fill="#131313"/>
+  <rect x="1190" y="450" width="260" height="34" rx="8" fill="#facc15"/>
+  <rect x="1190" y="515" width="170" height="22" rx="8" fill="#f6f5f1"/>
+  <text x="1320" y="620" fill="#f6f5f1" font-family="Inter, Arial, sans-serif" font-size="38" font-weight="800" text-anchor="middle">Bank deposit</text>
+</svg>

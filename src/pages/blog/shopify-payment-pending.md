@@ -4,7 +4,7 @@ draft: false
 title: "Shopify Payment Pending: Ship, Wait, or Escalate?"
 description: "Shopify payment pending? Separate order, payout, and bank-charge states, then use the right evidence to decide whether to wait, ship, or escalate."
 publishedOn: "2026-11-08"
-updatedOn: "2026-12-03"
+updatedOn: "2026-12-08"
 category: "COD & order operations"
 author: "Mehul"
 coverImage: "/Blogs/shopify-payment-pending/shopify-payment-pending-hero.svg"
@@ -58,7 +58,7 @@ Use the [RTO cost calculator](/tools/rto-simulator) if a manual-payment route al
 
 If the order itself says **Paid**, leave its status alone. Open **Finance > Payouts** instead. Shopify's [payout details documentation](https://help.shopify.com/en/manual/payments/shopify-payments/payouts/view-details) defines Pending funds as captured funds that have not yet been added to a scheduled payout, excluding reserved funds.
 
-The same page says a payout marked Deposited was sent to the bank, but the bank can still need one to three business days to display it. Use the payout ID, bank reference, expected date, currency, fees, refunds, adjustments, and reserve entries to reconcile the amount.
+The same page says a payout marked Deposited was sent to the bank, but the bank can still need one to three business days to display it. Use the payout ID, bank reference, expected date, currency, fees, refunds, adjustments, and reserve entries to reconcile the amount. If the deposit has arrived but is smaller than your sales report, work through a [Shopify payout reconciliation](/blog/shopify-payout-reconciliation) to place each difference.
 
 Settlement rules vary by country. Shopify's [payout timing table](https://help.shopify.com/en/manual/payments/shopify-payments/payouts/payout-timing) lists different minimum settlement periods by region and says bank processing can add one to three business days after payout. Weekends, public holidays, account reviews, incomplete setup, negative balances, schedule changes, and bank-account problems can also delay funds.
 
