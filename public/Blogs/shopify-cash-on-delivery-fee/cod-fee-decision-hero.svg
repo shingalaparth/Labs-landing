@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="t d" font-family="Inter, Arial, sans-serif">
+  <title id="t">Cash on delivery fee decision</title>
+  <desc id="d">Three checks in order for a cash on delivery fee: work out the cost, choose the method, and show the fee before the buyer pays.</desc>
+  <rect width="1600" height="900" fill="#f6f5f1"/>
+  <rect x="80" y="80" width="300" height="12" fill="#facc15"/>
+  <text x="80" y="190" font-size="76" font-weight="800" fill="#131313">Cash on delivery fee</text>
+  <text x="80" y="256" font-size="34" fill="#707178">Price it from cost. Pick the method. Show it early.</text>
+
+  <g>
+    <rect x="80" y="360" width="420" height="360" rx="24" fill="#ffffff" stroke="#131313" stroke-width="4"/>
+    <circle cx="150" cy="430" r="34" fill="#facc15"/>
+    <text x="150" y="443" font-size="34" font-weight="800" fill="#131313" text-anchor="middle">1</text>
+    <text x="120" y="530" font-size="46" font-weight="800" fill="#131313">Cost</text>
+    <text x="120" y="586" font-size="26" fill="#707178">Courier cash handling</text>
+    <text x="120" y="624" font-size="26" fill="#707178">plus extra failed deliveries</text>
+    <text x="120" y="662" font-size="26" fill="#707178">minus card fees avoided</text>
+  </g>
+  <path d="M520 540 H570" stroke="#131313" stroke-width="6"/>
+  <path d="M570 540 l-18 -14 v28 z" fill="#131313"/>
+
+  <g>
+    <rect x="590" y="360" width="420" height="360" rx="24" fill="#ffffff" stroke="#131313" stroke-width="4"/>
+    <circle cx="660" cy="430" r="34" fill="#facc15"/>
+    <text x="660" y="443" font-size="34" font-weight="800" fill="#131313" text-anchor="middle">2</text>
+    <text x="630" y="530" font-size="46" font-weight="800" fill="#131313">Method</text>
+    <text x="630" y="586" font-size="26" fill="#707178">COD shipping rate</text>
+    <text x="630" y="624" font-size="26" fill="#707178">Fee app</text>
+    <text x="630" y="662" font-size="26" fill="#707178">Prices or prepaid discount</text>
+  </g>
+  <path d="M1030 540 H1080" stroke="#131313" stroke-width="6"/>
+  <path d="M1080 540 l-18 -14 v28 z" fill="#131313"/>
+
+  <g>
+    <rect x="1100" y="360" width="420" height="360" rx="24" fill="#131313"/>
+    <circle cx="1170" cy="430" r="34" fill="#facc15"/>
+    <text x="1170" y="443" font-size="34" font-weight="800" fill="#131313" text-anchor="middle">3</text>
+    <text x="1140" y="530" font-size="46" font-weight="800" fill="#f6f5f1">Disclosure</text>
+    <text x="1140" y="586" font-size="26" fill="#f6f5f1">Amount shown before</text>
+    <text x="1140" y="624" font-size="26" fill="#f6f5f1">the buyer commits</text>
+    <text x="1140" y="662" font-size="26" fill="#facc15">At or below documented cost</text>
+  </g>
+  <text x="80" y="810" font-size="26" fill="#707178">MlabsGrowth</text>
+</svg>
