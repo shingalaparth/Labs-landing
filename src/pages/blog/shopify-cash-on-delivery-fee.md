@@ -4,7 +4,7 @@ draft: false
 title: "Shopify Cash on Delivery Fee: 4 Methods and the Math"
 description: "Add a Shopify cash on delivery fee the right way: compare four methods, work out a break-even fee from your own costs, and check EU, UK and India rules."
 publishedOn: "2026-12-09"
-updatedOn: "2026-12-09"
+updatedOn: "2026-12-10"
 category: "COD & order operations"
 author: "Mehul"
 coverImage: "/Blogs/shopify-cash-on-delivery-fee/cod-fee-decision-hero.svg"
@@ -57,7 +57,7 @@ Test three things before going live: the fee is visible before the buyer commits
 
 ### No fee at all
 
-Raising prices slightly, or rewarding prepaid orders instead, avoids the checkout friction entirely. A third option removes COD where it loses money: Shopify's function example hides it above a cart value. Any of these can beat a fee. The math decides.
+Raising prices slightly, or [rewarding prepaid orders instead](/blog/convert-cod-to-prepaid-shopify), avoids the checkout friction entirely. A third option removes COD where it loses money: Shopify's function example hides it above a cart value. Any of these can beat a fee. The math decides.
 
 ## How much should the fee be?
 

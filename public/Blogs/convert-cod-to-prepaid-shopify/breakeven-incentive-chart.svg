@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="t d">
+<title id="t">Break-even prepaid incentive per order, two methods</title>
+<desc id="d">Illustrative bar chart for a 40 dollar order: a blanket checkout discount breaks even at 0.69 per prepaid order, while a post-order offer to COD buyers breaks even at 2.07.</desc>
+<rect width="1600" height="900" fill="#f6f5f1"/>
+<g font-family="Inter, Arial, sans-serif" fill="#131313">
+<text x="100" y="130" font-size="56" font-weight="700">Break-even incentive per converted order</text>
+<text x="100" y="185" font-size="28" fill="#707178">Illustrative example, $40 / £32 / ₹3,300 order, figures in $</text>
+<line x1="400" y1="260" x2="400" y2="700" stroke="#131313" stroke-width="4"/>
+<text x="100" y="360" font-size="30" font-weight="700">Blanket</text>
+<text x="100" y="400" font-size="26" fill="#707178">checkout discount</text>
+<rect x="400" y="320" width="334" height="100" fill="#707178"/>
+<text x="760" y="388" font-size="40" font-weight="700">$0.69 (1.7%)</text>
+<text x="100" y="560" font-size="30" font-weight="700">Post-order</text>
+<text x="100" y="600" font-size="26" fill="#707178">offer to COD buyers</text>
+<rect x="400" y="520" width="1002" height="100" fill="#facc15" stroke="#131313" stroke-width="3"/>
+<text x="1000" y="588" font-size="40" font-weight="700" >$2.07 (5.2%)</text>
+<text x="100" y="790" font-size="26" fill="#707178">Assumes 20% COD refusal, 3% prepaid refusal, 2% gateway fee, 15 of 100 orders shift.</text>
+</g></svg>

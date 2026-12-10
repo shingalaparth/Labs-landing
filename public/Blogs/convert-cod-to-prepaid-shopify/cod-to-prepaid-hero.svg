@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="t d">
+<title id="t">COD order converting to a prepaid order</title>
+<desc id="d">A cash on delivery order card on the left, an incentive step in the middle capped by a break-even line, and a prepaid order card on the right.</desc>
+<rect width="1600" height="900" fill="#f6f5f1"/>
+<g font-family="Inter, Arial, sans-serif" fill="#131313">
+<text x="100" y="150" font-size="64" font-weight="700">COD order to prepaid order</text>
+<text x="100" y="205" font-size="30" fill="#707178">Offer only what the saved risk can pay for</text>
+<rect x="100" y="320" width="400" height="300" rx="24" fill="#ffffff" stroke="#131313" stroke-width="4"/>
+<text x="140" y="400" font-size="36" font-weight="700">COD order</text>
+<text x="140" y="460" font-size="28" fill="#707178">Pay on arrival</text>
+<text x="140" y="520" font-size="28" fill="#707178">Refusal risk stays</text>
+<text x="140" y="580" font-size="28" fill="#707178">Cash handling fee</text>
+<rect x="600" y="340" width="400" height="260" rx="24" fill="#facc15" stroke="#131313" stroke-width="4"/>
+<text x="640" y="420" font-size="36" font-weight="700">Incentive</text>
+<text x="640" y="480" font-size="28">Capped at break-even</text>
+<text x="640" y="540" font-size="28">Sent before dispatch</text>
+<rect x="1100" y="320" width="400" height="300" rx="24" fill="#ffffff" stroke="#131313" stroke-width="4"/>
+<text x="1140" y="400" font-size="36" font-weight="700">Prepaid order</text>
+<text x="1140" y="460" font-size="28" fill="#707178">Paid before shipping</text>
+<text x="1140" y="520" font-size="28" fill="#707178">Lower refusal risk</text>
+<text x="1140" y="580" font-size="28" fill="#707178">Gateway fee instead</text>
+<path d="M505 470 H595" stroke="#131313" stroke-width="6"/><path d="M580 450 L600 470 L580 490" fill="none" stroke="#131313" stroke-width="6"/>
+<path d="M1005 470 H1095" stroke="#131313" stroke-width="6"/><path d="M1080 450 L1100 470 L1080 490" fill="none" stroke="#131313" stroke-width="6"/>
+<text x="100" y="800" font-size="28" fill="#707178">MlabsGrowth</text>
+</g></svg>
