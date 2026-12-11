@@ -4,7 +4,7 @@ draft: false
 title: "RTO Costs: A Practical Guide for Ecommerce"
 description: "Learn the 4-part RTO cost formula, model COD and prepaid returns separately, and find the delivery failures that are draining ecommerce profit."
 publishedOn: "2026-09-13"
-updatedOn: "2026-12-09"
+updatedOn: "2026-12-11"
 category: "COD & order operations"
 author: "Mehul"
 readTime: "8 min read"
@@ -134,7 +134,7 @@ Begin with diagnosis, not a blanket rule. A sharp increase may come from one pos
 4. **Route couriers by performance.** Compare settled delivery outcomes by region instead of using one national average.
 5. **Offer a sensible prepaid incentive.** Compare the incentive cost with avoided RTO cost and payment economics. A [cash on delivery fee on Shopify](/blog/shopify-cash-on-delivery-fee) is the mirror-image option and needs the same test.
 6. **Review acquisition quality.** Campaigns optimised for cheap orders can attract low purchase intent.
-7. **Use reason codes.** Separate refusal, address error, unreachable customer, delay, damage, and serviceability failures.
+7. **Use reason codes.** Separate refusal, address error, unreachable customer, delay, damage, and serviceability failures. For cross-border parcels, add a reason for unpaid duties, which is covered in our [DDP vs DAP shipping guide](/blog/ddp-vs-dap-shopify).
 
 COD itself is not the only problem. Removing it can reduce accessible demand in markets where customers prefer it, so measure the net effect on delivered orders and contribution rather than the RTO percentage alone.
 

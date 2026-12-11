@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="t d">
+<title id="t">Illustrative cost per order, DAP versus DDP</title>
+<desc id="d">Bar chart of an illustrative example: DAP refusals cost 2.64 dollars per order, DDP absorbed brokerage costs 12 dollars per order.</desc>
+<rect width="1600" height="900" fill="#f6f5f1"/>
+<g font-family="Inter, Arial, sans-serif" fill="#131313">
+<text x="100" y="130" font-size="48" font-weight="700">Cost per order (illustrative example)</text>
+<text x="100" y="180" font-size="26" fill="#707178">8% refusals at $33 each vs $12 brokerage absorbed</text>
+<line x1="400" y1="260" x2="400" y2="740" stroke="#131313" stroke-width="3"/>
+<text x="100" y="360" font-size="32" font-weight="700">DAP refusals</text>
+<rect x="400" y="310" width="256" height="90" fill="#facc15"/>
+<text x="680" y="372" font-size="34">$2.64</text>
+<text x="100" y="600" font-size="32" font-weight="700">DDP brokerage</text>
+<rect x="400" y="550" width="1164" height="90" fill="#131313"/>
+<text x="1200" y="610" font-size="34" fill="#f6f5f1">$12.00</text>
+<text x="100" y="800" font-size="26" fill="#707178">Illustrative figures only. Use your own refusal rate and fees.</text>
+</g></svg>
