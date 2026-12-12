@@ -4,7 +4,7 @@ draft: false
 title: "DDP vs DAP Shipping on Shopify: How to Choose"
 description: "DDP vs DAP shipping on Shopify explained: who pays duties, the double-charge trap, a worked cost example and a rule for choosing per market."
 publishedOn: "2026-12-11"
-updatedOn: "2026-12-11"
+updatedOn: "2026-12-12"
 category: "COD & order operations"
 author: "Mehul"
 coverImage: "/Blogs/ddp-vs-dap-shopify/ddp-vs-dap-hero.svg"
@@ -57,6 +57,8 @@ That pattern looks a lot like a failed cash-on-delivery order, and the same logi
 Thresholds and who collects vary a lot. In the UK, [VAT applies to nearly all goods sent from abroad, with customs duty generally starting above £135](https://www.gov.uk/goods-sent-from-abroad/vat-and-duty-on-goods-sent-from-abroad). Other markets, including the US, EU, Canada, Australia, India and the Gulf, set their own thresholds and rates, and some changed recently. Shopify's [duties overview](https://help.shopify.com/en/manual/cross-border/duties) explains that customs authorities set the amount from the product's classification, its origin and the destination's rules.
 
 Treat any threshold you remember as out of date until you have checked the destination's official page.
+
+If a domestic sales-tax, VAT or GST line is missing before import charges are considered, use the [Shopify tax checkout test](/blog/shopify-tax-not-calculating) to isolate registration, product, customer and market settings.
 
 ## A rule for choosing per market
 
