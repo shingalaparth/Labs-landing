@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="t d" font-family="Inter, Arial, sans-serif">
+  <title id="t">Refund and exchange results for one order</title>
+  <desc id="d">Illustrative example in US dollars. The refund ends at minus 24.40 and the exchange at plus 6.60, a gap of 31.</desc>
+  <rect width="1600" height="900" fill="#f6f5f1"/>
+  <text x="100" y="125" font-size="64" font-weight="700" fill="#131313">Same return, two endings</text>
+  <text x="100" y="180" font-size="30" fill="#707178">Illustrative example in US dollars: a 60 order, 22 landed cost</text>
+
+  <rect x="100" y="240" width="660" height="450" rx="24" fill="#ffffff" stroke="#131313" stroke-width="3"/>
+  <text x="150" y="320" font-size="44" font-weight="700" fill="#131313">Refund</text>
+  <text x="150" y="385" font-size="30" fill="#707178">Money kept: 0</text>
+  <text x="150" y="435" font-size="30" fill="#707178">Replacement sent: none</text>
+  <text x="150" y="590" font-size="120" font-weight="700" fill="#131313">-24.40</text>
+  <text x="150" y="650" font-size="30" fill="#707178">result on the order</text>
+
+  <rect x="840" y="240" width="660" height="450" rx="24" fill="#facc15" stroke="#131313" stroke-width="3"/>
+  <text x="890" y="320" font-size="44" font-weight="700" fill="#131313">Exchange</text>
+  <text x="890" y="385" font-size="30" fill="#131313">Money kept: 60</text>
+  <text x="890" y="435" font-size="30" fill="#131313">Replacement and delivery: 29</text>
+  <text x="890" y="590" font-size="120" font-weight="700" fill="#131313">+6.60</text>
+  <text x="890" y="650" font-size="30" fill="#131313">result on the order</text>
+
+  <rect x="100" y="740" width="1400" height="100" rx="18" fill="#131313"/>
+  <text x="800" y="804" font-size="36" font-weight="700" text-anchor="middle" fill="#f6f5f1">Gap of 31 = 60 kept − 22 replacement cost − 7 delivery</text>
+</svg>

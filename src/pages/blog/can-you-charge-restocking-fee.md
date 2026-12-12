@@ -4,7 +4,7 @@ draft: false
 title: "Can You Charge a Restocking Fee? Rules and Math"
 description: "Can you charge a restocking fee? Check UK, EU, Australian and New York rules, price it from real handling costs, and test what it could cost in sales."
 publishedOn: "2026-12-01"
-updatedOn: "2026-12-01"
+updatedOn: "2026-12-12"
 category: "COD & order operations"
 author: "Mehul"
 coverImage: "/Blogs/can-you-charge-restocking-fee/restocking-fee-decision-hero.svg"
@@ -122,7 +122,7 @@ Shopify's [return and cancellation rules](https://help.shopify.com/en/manual/ful
 
 You can edit the fee by return or by item, according to Shopify's [return creation steps](https://help.shopify.com/en/manual/fulfillment/managing-orders/returns/creating-returns). Build that review into approval. Fault cases and statutory cancellations in England, Scotland and Wales need the fee removed before money moves, and a displayed percentage doesn't prove that your deduction is permitted.
 
-Different return windows are a separate control. Use the [market and product return-window setup](/blog/shopify-return-window-overrides) for those, then review fees on their own.
+Different return windows are a separate control. Use the [market and product return-window setup](/blog/shopify-return-window-overrides) for those, then review fees on their own. Where the item can be swapped instead, run the [exchange vs refund profit comparison](/blog/exchange-vs-refund-profit-math) before adding a fee to either path.
 
 ## Policy wording you can adapt
 
