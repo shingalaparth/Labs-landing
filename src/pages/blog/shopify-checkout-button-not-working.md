@@ -4,7 +4,7 @@ draft: false
 title: "Shopify Checkout Button Not Working? Find the Break"
 description: "Shopify checkout button not working? Use a controlled cart test to isolate button, theme, app, device, redirect, and hosted checkout failures."
 publishedOn: "2026-11-21"
-updatedOn: "2026-11-23"
+updatedOn: "2026-12-13"
 category: "Shopify conversion"
 author: "Mehul"
 coverImage: "/Blogs/shopify-checkout-button-not-working/checkout-handoff-hero.svg"
@@ -72,7 +72,7 @@ Do not paste a replacement `/checkout` link over the problem. That shortcut can 
 
 When the cart submits but the destination fails, check [Shopify Status](https://www.shopifystatus.com/) and capture the exact redirect URL, error text, time, region, and customer state. A clean status page does not prove one store is configured correctly, but an active checkout incident changes the owner and the response.
 
-Repeat the same cart as a guest and a signed-in customer, on mobile and desktop, and in each important market. Test the cart page and cart drawer separately. Also compare the standard checkout control with any accelerated wallet buttons; they can render through different theme components even though both lead toward checkout.
+Repeat the same cart as a guest and a signed-in customer, on mobile and desktop, and in each important market. Test the cart page and cart drawer separately. Also compare the standard checkout control with any accelerated wallet buttons; if those product-page or express options are missing, use the [accelerated checkout visibility matrix](/blog/shopify-accelerated-checkout-buttons-not-showing) before changing the cart button.
 
 If the shopper reaches checkout and then sees unavailable inventory, missing shipping, or a payment failure, the button has completed its job. Move the incident to the failing checkout step and keep the original cart evidence attached.
 
