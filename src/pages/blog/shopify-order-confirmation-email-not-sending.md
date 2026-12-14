@@ -4,7 +4,7 @@ draft: false
 title: "Shopify Order Confirmation Email Not Sending? 7 Checks"
 description: "Shopify order confirmation email not sending? Use seven checks to separate order creation, notification generation, delivery, and inbox placement."
 publishedOn: "2026-11-07"
-updatedOn: "2026-11-27"
+updatedOn: "2026-12-14"
 category: "COD & order operations"
 author: "Mehul"
 coverImage: "/Blogs/shopify-order-confirmation-email-not-sending/order-confirmation-email-hero.svg"
@@ -14,6 +14,8 @@ coverImageAlt: "Shopify order confirmation passing through seven operational che
 A Shopify order confirmation email not sending is not always an email problem. First prove that the order exists, that the buyer supplied an email at checkout, and that Shopify created a notification event; only then investigate delivery and the inbox.
 
 This seven-check operator checklist keeps those stages separate. It also gives support and operations teams one evidence record to use before they resend anything or change a template.
+
+If the buyer received a receipt but no dispatch notice, [check the shipping confirmation for the affected parcel](/blog/shopify-shipping-confirmation-email-not-sending).
 
 <figure class="blog-feature-image"><img src="/Blogs/shopify-order-confirmation-email-not-sending/order-confirmation-email-hero.svg" alt="Shopify order confirmation passing through seven operational checks" width="1600" height="900" fetchpriority="high" decoding="async"><figcaption>An order confirmation passes through order creation, contact capture, notification generation, delivery, and the buyer's inbox.</figcaption></figure>
 

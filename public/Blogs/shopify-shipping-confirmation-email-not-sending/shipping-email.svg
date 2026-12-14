@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<title>Where did the dispatch email go?</title><desc>A parcel and an envelope linked by a dotted shipping route</desc>
+<rect width="1600" height="900" fill="#f6f5f1"/>
+<g font-family="Inter, Arial, sans-serif" fill="#131313" text-anchor="middle">
+<text x="800" y="156" font-size="72" font-weight="700">Where did the dispatch email go?</text>
+<g stroke="#131313" stroke-width="10" stroke-linejoin="round" fill="#facc15">
+<path d="M190 350l200-90 200 90v245l-200 94-200-94Z"/><path fill="none" d="M190 350l200 95 200-95M390 445v244M290 305l200 94v85"/>
+<path stroke="#707178" stroke-dasharray="18 18" fill="none" d="M625 485C800 180 820 785 1000 485"/>
+<rect x="1020" y="350" width="410" height="270" rx="18"/><path fill="none" d="M1025 360l200 152 200-152"/>
+</g>
+
+<text x="800" y="800" fill="#707178" font-size="38">Match the missing email to the parcel the buyer expects.</text></g></svg>
