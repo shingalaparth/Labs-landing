@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="t d" font-family="Inter, Arial, sans-serif">
+  <title id="t">Refund, fight or accept decision flow</title>
+  <desc id="d">If a chargeback is open, send evidence when you can answer the reason, otherwise accept. If no chargeback is open, refund when the money is owed or your chance of winning is low, otherwise hold your position and keep evidence.</desc>
+  <rect width="1600" height="900" fill="#f6f5f1"/>
+  <text x="80" y="90" font-size="48" font-weight="800" fill="#131313">Refund, fight or accept</text>
+  <rect x="560" y="140" width="480" height="110" rx="20" fill="#131313"/>
+  <text x="800" y="207" font-size="34" font-weight="700" fill="#f6f5f1" text-anchor="middle">Is a chargeback open?</text>
+  <path d="M560 195 H390 V330 M1040 195 H1210 V330" fill="none" stroke="#131313" stroke-width="5"/>
+  <g font-size="30" font-weight="700" fill="#707178">
+    <text x="430" y="180">No</text>
+    <text x="1120" y="180">Yes</text>
+  </g>
+  <g fill="#ffffff" stroke="#131313" stroke-width="3">
+    <rect x="120" y="330" width="540" height="140" rx="20"/>
+    <rect x="940" y="330" width="540" height="140" rx="20"/>
+  </g>
+  <g font-size="30" font-weight="700" fill="#131313" text-anchor="middle">
+    <text x="390" y="390">Is the money owed, or is your</text>
+    <text x="390" y="435">chance of winning low?</text>
+    <text x="1210" y="390">Can you answer the stated</text>
+    <text x="1210" y="435">reason with a record?</text>
+  </g>
+  <path d="M250 470 V610 M530 470 V610 M1070 470 V610 M1350 470 V610" fill="none" stroke="#131313" stroke-width="5"/>
+  <g font-size="28" font-weight="700" fill="#707178">
+    <text x="270" y="550">Yes</text>
+    <text x="550" y="550">No</text>
+    <text x="1090" y="550">Yes</text>
+    <text x="1370" y="550">No</text>
+  </g>
+  <rect x="120" y="610" width="260" height="140" rx="20" fill="#facc15"/>
+  <rect x="400" y="610" width="260" height="140" rx="20" fill="#ffffff" stroke="#131313" stroke-width="3"/>
+  <rect x="940" y="610" width="260" height="140" rx="20" fill="#facc15"/>
+  <rect x="1220" y="610" width="260" height="140" rx="20" fill="#ffffff" stroke="#131313" stroke-width="3"/>
+  <g font-size="30" font-weight="700" fill="#131313" text-anchor="middle">
+    <text x="250" y="690">Refund now</text>
+    <text x="530" y="672">Hold, and</text>
+    <text x="530" y="712">save evidence</text>
+    <text x="1070" y="672">Send evidence</text>
+    <text x="1070" y="712">before due date</text>
+    <text x="1350" y="672">Accept and fix</text>
+    <text x="1350" y="712">the cause</text>
+  </g>
+  <text x="80" y="840" font-size="26" fill="#707178">While a chargeback is open, do not send a separate refund.</text>
+</svg>

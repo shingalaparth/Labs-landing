@@ -4,7 +4,7 @@ draft: false
 title: "Shopify High Risk Order: Fulfill, Verify or Cancel?"
 description: "Got a Shopify high risk order? Use a break-even rule and a worked loss calculation to decide whether to fulfill, verify or cancel before anything ships."
 publishedOn: "2026-12-03"
-updatedOn: "2026-12-03"
+updatedOn: "2026-12-14"
 category: "COD & order operations"
 author: "Mehul"
 coverImage: "/Blogs/shopify-high-risk-order/high-risk-order-decision-hero.svg"
@@ -113,7 +113,7 @@ If the customer completed 3D Secure, keep that record. Shopify's chargeback proc
 
 Cancel without much debate when three things line up: the order is high risk, the potential loss is well above the margin, and the customer does not respond to verification within your shipping window. A 2022 reply in the [Shopify Community thread on unverifiable high-risk orders](https://community.shopify.com/t/should-i-decline-a-high-risk-fraudulent-order/113023) leans the same way, encouraging merchants to lean toward safety and refund an order they cannot verify.
 
-Also cancel early, not after dispatch. Once the parcel is moving, your only defence is the chargeback response, and you are working against a deadline.
+Also cancel early, not after dispatch. Once the parcel is moving, your only defence is the chargeback response, and you are working against a deadline. If a dispute does arrive, check [whether you can refund a chargeback](/blog/can-you-refund-a-chargeback) before you touch the refund button.
 
 Then look for patterns. Several high-risk orders from one email domain, many small failed attempts or a sudden spike overnight point to a wider attack rather than one bad customer, and the [Shopify payment pending guide](/blog/shopify-payment-pending) helps separate a real payment from a failed attempt that only shows as a bank authorization.
 

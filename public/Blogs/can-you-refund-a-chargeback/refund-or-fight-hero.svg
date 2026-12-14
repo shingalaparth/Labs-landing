@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="t d" font-family="Inter, Arial, sans-serif">
+  <title id="t">Can you refund at this stage?</title>
+  <desc id="d">Complaint: yes, you can refund. Inquiry: yes, refund in full if the claim is fair. Chargeback open: no, send evidence or accept.</desc>
+  <rect width="1600" height="900" fill="#f6f5f1"/>
+  <text x="100" y="150" font-size="72" font-weight="800" fill="#131313">Can you still refund?</text>
+  <text x="100" y="215" font-size="32" fill="#707178">It depends on the stage of the dispute</text>
+  <rect x="100" y="300" width="440" height="460" rx="24" fill="#ffffff" stroke="#131313" stroke-width="3"/>
+  <rect x="580" y="300" width="440" height="460" rx="24" fill="#ffffff" stroke="#131313" stroke-width="3"/>
+  <rect x="1060" y="300" width="440" height="460" rx="24" fill="#131313"/>
+  <g font-size="40" font-weight="700" fill="#131313">
+    <text x="140" y="375">Complaint</text>
+    <text x="620" y="375">Inquiry</text>
+    <text x="1100" y="375" fill="#f6f5f1">Chargeback open</text>
+  </g>
+  <rect x="140" y="430" width="180" height="90" rx="14" fill="#facc15"/>
+  <rect x="620" y="430" width="180" height="90" rx="14" fill="#facc15"/>
+  <rect x="1100" y="430" width="180" height="90" rx="14" fill="#f6f5f1"/>
+  <g font-size="48" font-weight="800" fill="#131313" text-anchor="middle">
+    <text x="230" y="493">Yes</text>
+    <text x="710" y="493">Yes</text>
+    <text x="1190" y="493">No</text>
+  </g>
+  <g font-size="30" fill="#131313">
+    <text x="140" y="600">The money is with you.</text>
+    <text x="140" y="648">Fix it, or refund what</text>
+    <text x="140" y="696">the customer is owed.</text>
+    <text x="620" y="600">No money taken yet.</text>
+    <text x="620" y="648">Full refund if fair,</text>
+    <text x="620" y="696">evidence if not.</text>
+    <g fill="#f6f5f1">
+      <text x="1100" y="600">Money is withdrawn.</text>
+      <text x="1100" y="648">Send evidence</text>
+      <text x="1100" y="696">or accept the loss.</text>
+    </g>
+  </g>
+</svg>
