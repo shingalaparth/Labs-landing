@@ -4,7 +4,7 @@ draft: false
 title: "Shopify Products Not Showing in Collection? Fix It"
 description: "Shopify products not showing in collection? Trace publication, market, filter, condition, theme, and app failures with a controlled diagnostic."
 publishedOn: "2026-11-10"
-updatedOn: "2026-11-10"
+updatedOn: "2026-12-15"
 category: "Shopify conversion"
 author: "Mehul"
 coverImage: "/Blogs/shopify-products-not-showing-collection/collection-visibility-hero.svg"
@@ -35,7 +35,7 @@ Capture that evidence before changing anything.
 
 Open Products > Collections and find the affected item inside the collection. A manual collection needs an explicit product assignment. A condition-based collection needs the product or variant to satisfy its inclusion logic without being caught by an exclusion.
 
-Shopify's [collection creation documentation](https://help.shopify.com/en/manual/products/collections/create-collection) explains that condition-based collections can require all conditions or any condition. Check that switch, then compare every field used by the rule: tag, vendor, type, price, inventory state, metafield, product title, or variant title. Similar-looking values are not proof of a match.
+Shopify's [collection creation documentation](https://help.shopify.com/en/manual/products/collections/create-collection) explains that condition-based collections can require all conditions or any condition. Check that switch, then compare every field used by the rule: tag, vendor, type, price, inventory state, metafield, product title, or variant title. Similar-looking values are not proof of a match. If you [hide sold out products on Shopify](/blog/hide-sold-out-products-shopify), test an available item from another category to catch a rule that lets too much through.
 
 If the product should qualify but remains excluded, follow Shopify's [collection condition troubleshooting](https://help.shopify.com/en/manual/products/collections/conditions): make and revert a small product change, or temporarily adjust and restore the collection conditions. Verify the result in both admin and the storefront before moving on.
 
