@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" font-family="Inter, Arial, sans-serif" font-weight="700" fill="#131313">
+<title>A split gift order</title><desc>Market stocks flowers and Station stocks vases. Neither can dispatch the combined order.</desc>
+<rect width="1600" height="900" fill="#f6f5f1"/><rect x="90" y="72" width="380" height="66" rx="33" fill="#facc15"/><text x="126" y="116" font-size="32">LOCAL DELIVERY</text>
+<text x="90" y="250" font-size="78">One gift. Two stockrooms.</text>
+<path d="M480 440H740V680H480 M740 560H1110" fill="none" stroke="#707178" stroke-dasharray="18 12" stroke-width="8"/>
+<circle cx="740" cy="560" r="75" fill="#facc15"/><path d="M710 530l60 60m0-60l-60 60" stroke="#131313" stroke-width="14"/>
+<rect x="90" y="340" width="430" height="200" rx="35" fill="#facc15"/><rect x="90" y="580" width="430" height="200" rx="35" fill="#facc15"/>
+<text x="135" y="420" font-size="44">Market</text><text x="135" y="485" font-size="36">Bouquet only</text><text x="135" y="660" font-size="44">Station</text><text x="135" y="725" font-size="36">Vase only</text>
+<path d="M1040 500l200-165 200 165v260h-400Z" stroke="#131313" stroke-width="10" fill="#f6f5f1"/><text x="1120" y="580" font-size="44">Gift order</text><text x="1100" y="650" font-size="38">No local route</text>
+</svg>

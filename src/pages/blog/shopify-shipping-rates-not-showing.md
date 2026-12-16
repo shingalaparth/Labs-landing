@@ -4,14 +4,14 @@ draft: false
 title: "Shopify Shipping Rates Not Showing? Fix the Gap"
 description: "Shopify shipping rates not showing? Use a controlled cart-and-address test to isolate product, profile, market, location, condition, and carrier failures."
 publishedOn: "2026-11-17"
-updatedOn: "2026-11-17"
+updatedOn: "2026-12-16"
 category: "Shopify conversion"
 author: "Mehul"
 coverImage: "/Blogs/shopify-shipping-rates-not-showing/shipping-rate-test-hero.svg"
 coverImageAlt: "Checkout shipping rate test across cart address and fulfillment settings"
 ---
 
-When Shopify shipping rates are not showing, test one known cart against one known address before editing every shipping setting. The missing rate usually means the checkout does not match a product, location, market, zone, condition, or live quote rule.
+When Shopify shipping rates are not showing, test one known cart against one known address before editing every shipping setting. If courier rates appear but the local option is missing, [test local delivery with a mixed cart](/blog/shopify-local-delivery-not-showing). The missing rate usually means the checkout does not match a product, location, market, zone, condition, or live quote rule.
 
 <figure class="blog-feature-image"><img src="/Blogs/shopify-shipping-rates-not-showing/shipping-rate-test-hero.svg" alt="Checkout shipping rate test across cart address and fulfillment settings" width="1600" height="900" fetchpriority="high" decoding="async"><figcaption>A controlled checkout test turns a vague shipping error into a specific rule mismatch.</figcaption></figure>
 
