@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<title>Release the revised order</title><desc>Check the packing slip and the new total before updating the buyer.</desc>
+<rect width="1600" height="900" fill="#f6f5f1"/>
+<g font-family="Inter, Arial, sans-serif" fill="#131313">
+<text x="100" y="105" font-size="28" letter-spacing="5" fill="#707178">ORDER OPERATIONS</text>
+<text x="95" y="215" font-size="84" font-weight="700">Release the revised order</text>
+<g transform="translate(100 300)">
+<rect width="660" height="260" rx="32" fill="#131313"/>
+<text x="45" y="82" font-size="48" fill="#facc15">Warehouse</text>
+<text x="45" y="155" font-size="35" fill="#f6f5f1">Replace the packing slip</text>
+<text x="45" y="210" font-size="35" fill="#f6f5f1">Confirm parcel contents</text>
+<path d="M330 260v70H700v60" fill="none" stroke="#131313" stroke-width="8"/></g><g transform="translate(840 300)">
+<rect width="660" height="260" rx="32" fill="#131313"/>
+<text x="45" y="82" font-size="48" fill="#facc15">Payment</text>
+<text x="45" y="155" font-size="35" fill="#f6f5f1">Compare paid and revised totals</text>
+<text x="45" y="210" font-size="35" fill="#f6f5f1">Record any refund due</text>
+<path d="M330 260v70H-40v60" fill="none" stroke="#131313" stroke-width="8"/></g><rect x="380" y="680" width="840" height="130" rx="65" fill="#facc15"/><text x="800" y="760" text-anchor="middle" font-size="46">Confirm the changes with the buyer</text>
+</g></svg>

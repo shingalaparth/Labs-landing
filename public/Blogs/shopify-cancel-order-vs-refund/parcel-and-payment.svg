@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<title>Cancel order or refund?</title><desc>A held parcel and a payment receipt show separate decisions.</desc>
+<rect width="1600" height="900" fill="#f6f5f1"/>
+<g font-family="Inter, Arial, sans-serif" fill="#131313">
+<text x="100" y="105" font-size="28" letter-spacing="5" fill="#707178">ORDER OPERATIONS</text>
+<text x="95" y="215" font-size="84" font-weight="700">Cancel order or refund?</text>
+<g stroke="#131313" stroke-width="9" stroke-linejoin="round"><path fill="#facc15" d="M180 415l260-105 260 105v270L440 800 180 685Z"/><path fill="none" d="M180 415l260 115 260-115M440 530v270M310 360l260 115v100"/><circle cx="640" cy="660" r="105" fill="#131313"/><path stroke="#f6f5f1" stroke-width="30" d="M610 615v90m60-90v90"/><path fill="#f6f5f1" d="M960 320h420v450l-70-35-70 35-70-35-70 35-70-35-70 35Z"/><path d="M1010 470h320m-320 60h220m-220 60h320"/></g><text x="1010" y="410" font-size="44" font-weight="700">PAYMENT</text><rect x="1010" y="630" width="320" height="65" rx="32" fill="#facc15"/><text x="1170" y="675" text-anchor="middle" font-size="36">Review status</text>
+</g></svg>

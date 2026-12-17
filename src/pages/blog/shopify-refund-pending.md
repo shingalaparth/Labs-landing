@@ -4,14 +4,14 @@ draft: false
 title: "Shopify Refund Pending: What to Check and When"
 description: "Shopify refund pending? Separate normal processing from a stuck refund, check the payment trail, and give customers a precise next step with confidence."
 publishedOn: "2026-11-14"
-updatedOn: "2026-11-14"
+updatedOn: "2026-12-17"
 category: "COD & order operations"
 author: "Mehul"
 coverImage: "/Blogs/shopify-refund-pending/shopify-refund-pending-hero.svg"
 coverImageAlt: "Shopify refund statuses moving from request through payment processing"
 ---
 
-A Shopify refund pending status is normally a processing state, not proof that the refund failed. Check the order timeline, original payment provider, and store balance before retrying anything; then tell the customer whether the refund is still processing, has failed, or has already reached their bank.
+A Shopify refund pending status is normally a processing state, not proof that the refund failed. Check the order timeline, original payment provider, and store balance before retrying anything; then tell the customer whether the refund is still processing, has failed, or has already reached their bank. If the customer also wants to stop dispatch, compare [Shopify cancellation and refund options](/blog/shopify-cancel-order-vs-refund) before changing the order.
 
 <figure class="blog-feature-image"><img src="/Blogs/shopify-refund-pending/shopify-refund-pending-hero.svg" alt="Shopify refund statuses moving from request through payment processing" width="1600" height="900" fetchpriority="high" decoding="async"><figcaption>A pending refund sits between the merchant request and the customer's bank, so each handoff needs its own evidence.</figcaption></figure>
 
