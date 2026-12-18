@@ -4,7 +4,7 @@ draft: false
 title: "Shopify Batch Fulfillment: A Peak-Season Pilot"
 description: "Shopify batch fulfillment groups up to 250 fulfillments. Use this 7-step pilot to test eligibility, picking, labels, scanning, and exception handling."
 publishedOn: "2026-10-17"
-updatedOn: "2026-10-19"
+updatedOn: "2026-12-18"
 category: "COD & order operations"
 author: "Mehul"
 readTime: "9 min read"
@@ -23,7 +23,7 @@ faqs:
 
 Shopify batch fulfillment can now group up to 250 fulfillments into one customizable pick, print, and pack workflow. Shopify announced the feature on October 16, 2026, just as D2C teams are preparing for holiday order peaks.
 
-The useful question is not whether a store can create the largest possible batch. It is whether a small group of compatible orders can move faster without hiding a wrong address, mixed fulfillment service, COD hold, missing barcode, or unusual package. This guide turns the new feature into a controlled seven-step pilot.
+The useful question is not whether a store can create the largest possible batch. It is whether a small group of compatible orders can move faster without hiding a wrong address, mixed fulfillment service, COD hold, missing barcode, or unusual package. This guide turns the new feature into a controlled seven-step pilot. If only part of a line is ready, check the [Shopify partial fulfillment steps](/blog/shopify-partial-fulfillment) before adding the remaining units to a batch.
 
 <figure class="blog-feature-image" style="overflow-x: auto;">
   <img src="/Blogs/shopify-batch-fulfillment-pilot/shopify-batch-fulfillment-hero.svg" alt="A batch of Shopify orders moving through pick, print, scan, and pack stages with exceptions separated for review" width="1600" height="900" fetchpriority="high" decoding="async" style="min-width: 1000px;">
